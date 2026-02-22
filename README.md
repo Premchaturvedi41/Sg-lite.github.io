@@ -1,2 +1,2 @@
 # Sg-lite.github.io
-SGLITE - High-quality LED lights and floodlights manufacturer l Energy-efficient lights. Innovative, durable, and eco-friendly lightning products
+SGLITE - High-quality & LED lights, Floodlights streetlights highwaylights and Gardenlight manufacturer l Energy-efficient lighting Solutions for India"
